@@ -5,7 +5,7 @@ const protect = require("../middleware/authMiddleware");
 const router = express.Router();
 
 // POST /api/jobs
-rrouter.post("/", protect, async (req, res) => {
+router.post("/", protect, async (req, res) => {
   try {
     const job = await Job.create({
       ...req.body,
