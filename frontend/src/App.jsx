@@ -143,6 +143,7 @@ import "./App.css";
 
 import Login from "./pages/Login";
 import Register from "./pages/Register";
+import ApplicationLift from "./components/ApplicationLift";
 
 import {
   BarChart,
@@ -553,9 +554,22 @@ function App() {
           </p>
         </div>
 
-        <button onClick={handleLogout}>
-          Logout
-        </button>
+        <div className="header-actions">
+          <button
+            className="lift-nav-button"
+            onClick={() =>
+              document.getElementById("application-lift")?.scrollIntoView({
+                behavior: "smooth",
+                block: "start",
+              })
+            }
+          >
+            Application Lift ↓
+          </button>
+          <button onClick={handleLogout}>
+            Logout
+          </button>
+        </div>
       </header>
 
       {/* =========================
@@ -629,6 +643,12 @@ function App() {
         </ResponsiveContainer>
 
       </div>
+
+      {/* =========================
+          Application Lift
+      ========================= */}
+
+      <ApplicationLift jobs={jobs} />
 
       {/* =========================
           Add / Edit Application

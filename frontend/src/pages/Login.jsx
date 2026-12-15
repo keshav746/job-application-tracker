@@ -47,9 +47,9 @@ function Login({ onLogin, onShowRegister }) {
     <div className="auth-container">
       <div className="auth-card">
 
-        <h1>Job Application Tracker</h1>
-
-        <h2>Login</h2>
+        <h1 className="login-title">
+          Job Application Tracker
+        </h1>
 
         {error && (
           <p className="error-message">

@@ -56,7 +56,9 @@ function Register({ onShowLogin }) {
     <div className="auth-container">
       <div className="auth-card">
 
-        <h1>Job Application Tracker</h1>
+       <h1 className="login-title">
+          Job Application Tracker
+        </h1>
 
         <h2>Create Account</h2>
 

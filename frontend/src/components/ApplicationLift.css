@@ -1,0 +1,77 @@
+
+/* Application Lift - integrated with the saved job applications */
+.application-lift-section {
+  margin: 0 0 32px;
+  padding: 26px;
+  border-radius: 16px;
+  background: #101b33;
+  color: #f8fafc;
+  box-shadow: 0 8px 28px rgba(15, 23, 42, .12);
+  scroll-margin-top: 24px;
+}
+.application-lift-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+.application-lift-heading h2 { color: #fff; margin: 4px 0 7px; }
+.application-lift-heading p { color: #b8c4d8; font-size: 14px; }
+.lift-eyebrow { color: #8bb8ff !important; font-size: 11px !important; font-weight: 800; letter-spacing: 1.8px; }
+.lift-job-picker { display: grid; gap: 7px; min-width: min(100%, 300px); color: #cbd5e1; font-size: 12px; font-weight: 700; }
+.lift-job-picker select { width: 100%; padding: 11px 12px; border: 1px solid #40516f; border-radius: 8px; color: #f8fafc; background: #1b2a46; }
+.lift-summary-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
+.lift-summary-card { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 13px 15px; border: 1px solid #30415f; border-radius: 10px; background: #172641; color: #cbd5e1; font-size: 13px; }
+.lift-summary-card strong { color: #fff; font-size: 22px; }
+.lift-summary-card.is-current { border-color: #75a9ff; background: #20395f; }
+.career-lift-panel { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(250px, .85fr); gap: 22px; padding: 20px; border: 1px solid #30415f; border-radius: 12px; background: #14223b; }
+.career-lift-building { display: grid; grid-template-columns: 125px minmax(100px, 1fr) 112px; gap: 12px; min-height: 310px; }
+.career-floor-labels, .career-lift-shaft { display: flex; flex-direction: column; justify-content: space-between; position: relative; }
+.career-floor-label { display: flex; flex-direction: column; justify-content: center; gap: 3px; min-height: 64px; padding: 8px; border-right: 3px solid #344663; color: #aab8ce; }
+.career-floor-label strong { font-size: 13px; }
+.career-floor-label small { font-size: 9px; letter-spacing: 1px; }
+.career-floor-label.is-active { color: #fff; border-color: #62a0ff; }
+.rejected-floor { margin-top: 8px; border-color: #794c59; }
+.rejected-floor.is-active { color: #fecaca; border-color: #fb7185; }
+.career-lift-shaft { border: 2px solid #536784; border-radius: 10px; background: linear-gradient(90deg, #1d3150, #101d34); overflow: hidden; }
+.career-shaft-floor { height: 33.333%; display: flex; align-items: center; padding: 0 8px; border-bottom: 1px solid #536784; }
+.career-shaft-floor:last-of-type { border-bottom: 0; }
+.career-shaft-floor span { width: 100%; height: 2px; background: #52647e; }
+.career-shaft-floor.is-active span { background: #60a5fa; box-shadow: 0 0 10px #60a5fa; }
+.career-lift-cabin { position: absolute; left: 10%; width: 80%; height: 31%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 3px; border: 2px solid #93c5fd; border-radius: 7px; background: linear-gradient(145deg, #3b82f6, #1d4ed8); color: white; box-shadow: 0 5px 16px #07152e; transition: bottom .65s ease; }
+.career-lift-cabin strong { font-size: 9px; letter-spacing: .5px; }
+.career-cabin-icon { font-size: 22px; line-height: 1; }
+.career-lift-cabin.is-rejected { border-color: #fda4af; background: linear-gradient(145deg, #e11d48, #9f1239); }
+.career-lift-side { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 9px; padding-left: 8px; }
+.career-lift-indicator { color: #93c5fd; font-size: 9px; font-weight: 800; letter-spacing: 1px; }
+.career-lift-side > strong { font-size: 17px; color: #bfdbfe; overflow-wrap: anywhere; }
+.career-lift-side > strong.rejected-text { color: #fda4af; }
+.career-lift-side small { color: #9fb0c8; }
+.career-lift-details { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.career-status-pill { display: inline-flex; padding: 5px 10px; border-radius: 999px; background: #263b5c; color: #dbeafe; font-size: 11px; font-weight: 800; }
+.status-interview { background: #713f12; color: #fde68a; }
+.status-selected { background: #14532d; color: #bbf7d0; }
+.status-rejected { background: #881337; color: #fecdd3; }
+.career-lift-details h3 { margin: 13px 0 3px; color: #fff; font-size: 24px; }
+.career-lift-details p { color: #c0ccdd; line-height: 1.55; font-size: 13px; }
+.career-lift-details .career-job-title { margin-bottom: 14px; color: #8fbaff; }
+.career-next-step { display: grid; gap: 5px; width: 100%; margin-top: 18px; padding: 13px; border-radius: 9px; background: #1d3150; color: #dbeafe; font-size: 12px; }
+.career-next-step span { color: #b9c8dc; line-height: 1.5; }
+.career-lift-details .career-lift-note { margin-top: 14px; color: #8fa2bd; font-size: 11px; }
+.career-lift-empty { padding: 35px 20px; text-align: center; border: 1px dashed #536784; border-radius: 12px; color: #dbeafe; }
+.career-lift-empty p { margin-top: 8px; color: #aebed3; font-size: 13px; }
+@media (max-width: 760px) {
+  .application-lift-heading { align-items: stretch; flex-direction: column; }
+  .lift-summary-grid { grid-template-columns: repeat(2, 1fr); }
+  .career-lift-panel { grid-template-columns: 1fr; }
+  .career-lift-building { grid-template-columns: 100px minmax(90px, 1fr) 95px; min-height: 280px; }
+}
+@media (max-width: 420px) {
+  .application-lift-section { padding: 16px; }
+  .career-lift-panel { padding: 12px; }
+  .career-lift-building { grid-template-columns: 82px minmax(75px, 1fr) 78px; gap: 7px; }
+  .career-floor-label { padding: 5px; }
+  .career-floor-label strong { font-size: 11px; }
+  .career-lift-side > strong { font-size: 13px; }
+}
